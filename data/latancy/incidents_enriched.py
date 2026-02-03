@@ -1,0 +1,12 @@
+incident_id,
+start_ts,
+end_ts,
+duration_sec,
+max_rtt,
+worst_state,
+total_probes,
+loss_count,
+avg_loss_rate,
+max_loss_rate,
+avg_jitter_ms,
+max_jitter_ms

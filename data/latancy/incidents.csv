@@ -1,0 +1,3 @@
+incident_id,start_ts,end_ts,duration_sec,max_rtt,worst_state,total_probes,loss_count,avg_loss_rate,max_loss_rate
+1,1769177520.744626,1769177530.878245,10.1336190700531,275.0,severe,2,0,0.0000,0.0000
+2,1769177590.870051,1769177610.833964,19.963913202285767,238.0,elevated,3,0,0.0000,0.0000

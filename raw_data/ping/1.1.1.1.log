@@ -1,0 +1,16 @@
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+[1769177520.744626] 64 bytes from 1.1.1.1: icmp_seq=1 ttl=55 time=153 ms
+[1769177530.878245] 64 bytes from 1.1.1.1: icmp_seq=2 ttl=55 time=275 ms
+[1769177540.709089] 64 bytes from 1.1.1.1: icmp_seq=3 ttl=55 time=96.8 ms
+[1769177550.739094] 64 bytes from 1.1.1.1: icmp_seq=4 ttl=55 time=117 ms
+[1769177560.708087] 64 bytes from 1.1.1.1: icmp_seq=5 ttl=55 time=78.9 ms
+[1769177570.718126] 64 bytes from 1.1.1.1: icmp_seq=6 ttl=55 time=78.8 ms
+[1769177580.734826] 64 bytes from 1.1.1.1: icmp_seq=7 ttl=55 time=85.4 ms
+[1769177590.870051] 64 bytes from 1.1.1.1: icmp_seq=8 ttl=55 time=210 ms
+[1769177600.906703] 64 bytes from 1.1.1.1: icmp_seq=9 ttl=55 time=238 ms
+[1769177610.833964] 64 bytes from 1.1.1.1: icmp_seq=10 ttl=55 time=155 ms
+[1769177620.764924] 64 bytes from 1.1.1.1: icmp_seq=11 ttl=55 time=75.7 ms
+
+--- 1.1.1.1 ping statistics ---
+11 packets transmitted, 11 received, 0% packet loss, time 100120ms
+rtt min/avg/max/mdev = 75.685/142.102/275.374/67.474 ms

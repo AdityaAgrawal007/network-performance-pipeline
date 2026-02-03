@@ -1,0 +1,25 @@
+# below is a section, indentation matters in YAML
+ping_targets:
+  # here we use lists (-) and key: value pairs i.e. these belong to this section now
+  - name: cloudflare_dns
+    address: 1.1.1.1
+  - name: google_dns
+    address: 8.8.8.8
+  - name: quad9_dns
+    address: 9.9.9.9
+
+ping:
+  probing_frequency: 10
+  timeout_seconds: 2
+
+storage:
+  raw_dir: raw_dir/ping
+  parsed_dir: data/
+
+analysis:
+  window_minutes: 5
+  baseline_hours: 24
+
+observer:
+  location: college_network
+  timezone: Asia/Kolkata
